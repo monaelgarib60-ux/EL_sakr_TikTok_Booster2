@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EL_sakr TikTok Booster</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #09090f;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #a855f7;
+}
+
+header p {
+  color: #aaa;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+}
+
+.card {
+  background: #171522;
+  border: 1px solid #382452;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+h2 {
+  color: #c084fc;
+  margin-bottom: 15px;
+  font-size: 19px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #65418c;
+  border-radius: 10px;
+  background: #0d0b15;
+  color: white;
+  outline: none;
+  direction: ltr;
+  margin-bottom: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(90deg,#7e22ce,#a855f7);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  opacity: .8;
+}
+
+.result {
+  display: none;
+  margin-top: 15px;
+  color: #ddd;
+  line-height: 1.9;
+}
+
+.stat {
+  background: #211a30;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.stat span {
+  color: #c084fc;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  padding: 25px 5px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🦅 EL_sakr</div>
+  <p>TikTok Smart Growth Assistant</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🔗 تحليل رابط TikTok</h2>
+
+    <input
+      id="videoUrl"
+      type="url"
+      placeholder="ضع رابط فيديو TikTok هنا"
+    >
+
+    <button onclick="analyze()">
+      تحليل الرابط
+    </button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <div class="card">
+    <h2>🚀 أدوات تحسين الوصول</h2>
+
+    <div class="stat">
+      <span>📈</span> نصائح لزيادة المشاهدات الحقيقية
+    </div>
+
+    <div class="stat">
+      <span>👥</span> تحسين جذب المتابعين
+    </div>
+
+    <div class="stat">
+      <span>🎯</span> تحسين وصف الفيديو
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>ℹ️ عن الأداة</h2>
+    <p style="color:#aaa;line-height:1.8">
+      EL_sakr أداة مساعدة لتحليل روابط TikTok
+      وتقديم نصائح لتحسين المحتوى والوصول
+      إلى جمهور حقيقي.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  EL_sakr TikTok Booster © 2026
+</footer>
+
+<script>
+function analyze() {
+  const url = document.getElementById("videoUrl").value.trim();
+  const result = document.getElementById("result");
+
+  if (!/^https?:\/\/([a-z0-9-]+\.)*tiktok\.com\//i.test(url)) {
+    alert("من فضلك أدخل رابط TikTok صحيح");
+    return;
+  }
+
+  result.style.display = "block";
+
+  result.innerHTML = `
+    <h2>✅ تم قبول الرابط</h2>
+    <div class="stat">
+      الرابط جاهز للمراجعة.
+    </div>
+    <div class="stat">
+      📊 المشاهدات: تحتاج إلى مصدر بيانات
+    </div>
+    <div class="stat">
+      👥 المتابعون: تحتاج إلى مصدر بيانات
+    </div>
+    <button style="margin-top:15px"
+      onclick="window.open('${url.replace(/'/g, "%27")}','_blank')">
+      فتح الفيديو
+    </button>
+  `;
+}
+</script>
+
+</body>
+</html>
