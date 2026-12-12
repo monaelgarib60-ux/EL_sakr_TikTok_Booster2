@@ -1,0 +1,13 @@
+
+{
+  "name": "EL_sakr TikTok Booster",
+  "short_name": "EL_sakr",
+  "description": "TikTok Smart Growth Assistant",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090f",
+  "theme_color": "#7e22ce",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl"
+}
