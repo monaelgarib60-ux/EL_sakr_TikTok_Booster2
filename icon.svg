@@ -1,0 +1,6 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#09090f"/>
+  <path d="M256 75 L310 170 L420 120 L365 255 L430 340 L300 315 L256 420 L212 315 L82 340 L147 255 L92 120 L202 170 Z" fill="#a855f7"/>
+  <text x="256" y="285" font-size="100" font-weight="bold" text-anchor="middle" fill="white">E</text>
+</svg>
